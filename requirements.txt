@@ -1,0 +1,17 @@
+pandas
+numpy
+scikit-learn
+lightgbm
+xgboost
+torch
+transformers
+spacy
+flask
+fastapi
+uvicorn
+pydantic
+requests
+pytest
+jupyter
+matplotlib
+seaborn

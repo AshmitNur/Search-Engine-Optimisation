@@ -1,0 +1,23 @@
+Best Hyperparameters from Optuna Tuning
+========================================
+
+learning_rate: 0.05345083429711442
+num_leaves: 85
+max_depth: 12
+min_data_in_leaf: 99
+feature_fraction: 0.7655861314080078
+bagging_fraction: 0.8040460158684092
+bagging_freq: 1
+lambda_l1: 0.00419342502493088
+lambda_l2: 0.00010494543807024175
+min_gain_to_split: 0.46750785844478016
+objective: lambdarank
+metric: ndcg
+ndcg_eval_at: [1, 3, 5, 10]
+boosting_type: gbdt
+verbosity: -1
+force_col_wise: True
+random_state: 42
+
+Best NDCG@10 (validation): 0.512708
+Final best iteration: 118
